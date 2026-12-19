@@ -1,0 +1,105 @@
+﻿Order_ID                                           Order_Date Customer_NAME                                      Region                                             Category                                           Sales                  order_date_clean
+-------------------------------------------------- ---------- -------------------------------------------------- -------------------------------------------------- -------------------------------------------------- ---------------------- ----------------
+CA-2017-152156                                     2017-11-08 Claire Gute                                        South                                              Furniture                                          261.959991455078       2017-11-08
+CA-2017-152156                                     2017-11-08 Claire Gute                                        South                                              Furniture                                          731.940002441406       2017-11-08
+CA-2017-138688                                     2017-06-12 Darrin Van Huff                                    West                                               Office Supplies                                    14.6199998855591       2017-06-12
+US-2016-108966                                     2016-10-11 Sean O'Donnell                                     South                                              Furniture                                          957.577514648438       2016-10-11
+US-2016-108966                                     2016-10-11 Sean O'Donnell                                     South                                              Office Supplies                                    22.3680000305176       2016-10-11
+CA-2015-115812                                     2015-06-09 Brosina Hoffman                                    West                                               Furniture                                          48.8600006103516       2015-06-09
+CA-2015-115812                                     2015-06-09 Brosina Hoffman                                    West                                               Office Supplies                                    7.28000020980835       2015-06-09
+CA-2015-115812                                     2015-06-09 Brosina Hoffman                                    West                                               Technology                                         907.151977539063       2015-06-09
+CA-2015-115812                                     2015-06-09 Brosina Hoffman                                    West                                               Office Supplies                                    18.503999710083        2015-06-09
+CA-2015-115812                                     2015-06-09 Brosina Hoffman                                    West                                               Office Supplies                                    114.900001525879       2015-06-09
+
+(10 rows affected)
+
+total_rows
+-----------
+9800
+
+(1 row affected)
+
+Region                                             total_sales
+-------------------------------------------------- ----------------------
+West                                               710219.68
+East                                               669518.72
+Central                                            492646.91
+South                                              389151.46
+
+(4 rows affected)
+
+Category                                           total_sales
+-------------------------------------------------- ----------------------
+Technology                                         827455.87
+Furniture                                          728658.57
+Office Supplies                                    705422.33
+
+(3 rows affected)
+
+Customer_NAME                                      total_sales
+-------------------------------------------------- ----------------------
+Sean Miller                                        25043.05
+Tamara Chand                                       19052.22
+Raymond Buch                                       15117.34
+Tom Ashbrook                                       14595.62
+Adrian Barton                                      14473.57
+Ken Lonsdale                                       14175.23
+Sanjit Chand                                       14142.33
+Hunter Lopez                                       12873.3
+Sanjit Engle                                       12209.44
+Christopher Conant                                 12129.07
+
+(10 rows affected)
+
+yr          Region                                             total_sales
+----------- -------------------------------------------------- ----------------------
+2015        Central                                            102920.52
+2015        East                                               127652.82
+2015        South                                              103374.91
+2015        West                                               145907.96
+2016        Central                                            102425.17
+2016        East                                               153225.18
+2016        South                                              70076.08
+2016        West                                               133709.57
+2017        Central                                            145673.88
+2017        East                                               178511.54
+2017        South                                              93535.9
+2017        West                                               182471.23
+2018        Central                                            141627.34
+2018        East                                               210129.18
+2018        South                                              122164.57
+2018        West                                               248130.93
+
+(16 rows affected)
+
+top10_pct
+----------------------
+6.8
+
+(1 row affected)
+
+avg_order_value
+----------------------
+459.48
+
+(1 row affected)
+
+month_no    total_sales
+----------- ----------------------
+11          350161.71
+12          321480.17
+9           300103.41
+10          199496.29
+3           197573.59
+8           157315.93
+5           154086.72
+6           145837.52
+7           145535.69
+4           136283
+1           94291.63
+2           59371.12
+
+(12 rows affected)
+
+
+Completion time: 2026-12-17T09:24:08.4802879+02:00
